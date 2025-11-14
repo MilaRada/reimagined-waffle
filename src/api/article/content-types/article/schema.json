@@ -1,0 +1,98 @@
+{
+  "kind": "collectionType",
+  "collectionName": "articles",
+  "info": {
+    "singularName": "article",
+    "pluralName": "articles",
+    "displayName": "Articles"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "content": {
+      "type": "blocks"
+    },
+    "coverImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "metaTitle": {
+      "type": "string"
+    },
+    "metaDescription": {
+      "type": "text"
+    },
+    "contentBlocks": {
+      "type": "dynamiczone",
+      "components": [
+        "article-blocks.text-block",
+        "article-blocks.image-block",
+        "article-blocks.gallery-block",
+        "article-blocks.quote-block",
+        "meta.seo-meta",
+        "meta.tag",
+        "meta.alt-text",
+        "meta.universal-link"
+      ]
+    },
+    "summary": {
+      "type": "text"
+    },
+    "body": {
+      "type": "blocks"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "videoEmbed": {
+      "type": "string"
+    },
+    "seoMeta": {
+      "type": "component",
+      "component": "meta.seo-meta",
+      "repeatable": false
+    },
+    "tags": {
+      "type": "component",
+      "component": "meta.tag",
+      "repeatable": true
+    },
+    "accessibilityMedia": {
+      "type": "component",
+      "component": "meta.alt-text",
+      "repeatable": true
+    },
+    "keywords": {
+      "type": "text"
+    },
+    "allowInSearch": {
+      "type": "boolean",
+      "default": true
+    },
+    "allowRandomSurfacing": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

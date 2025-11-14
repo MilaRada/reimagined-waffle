@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_meta_universal_links",
+  "info": {
+    "displayName": "universalLink"
+  },
+  "options": {},
+  "attributes": {
+    "projectname": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

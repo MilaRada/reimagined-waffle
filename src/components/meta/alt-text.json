@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_meta_alt_texts",
+  "info": {
+    "displayName": "altText"
+  },
+  "options": {},
+  "attributes": {
+    "imageRef": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "altDescription": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

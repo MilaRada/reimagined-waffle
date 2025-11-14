@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_meta_seo_metas",
+  "info": {
+    "displayName": "seoMeta"
+  },
+  "options": {},
+  "attributes": {
+    "metaTitle": {
+      "type": "string"
+    },
+    "MetaDescription": {
+      "type": "text"
+    },
+    "canonical": {
+      "type": "string"
+    },
+    "keywords": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
